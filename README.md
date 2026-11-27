@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # InsightLab — CSV EDA Dashboard
 
 ## Setup in VS Code
@@ -22,3 +23,7 @@
 - CSV downloads for dataset and column profile
 
 The app analyzes locally within your Python environment; it does not send the CSV to an external analytics service.
+=======
+# hello_bro
+the first repo
+>>>>>>> da8245587eed40a7aa92d03ff1d08824fd5cd71d
